@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fffbf0">
+  <title>2027 새해 말씀 뽑기 · 홍콩엘림교회</title>
+  <meta name="description" content="기도하는 마음으로 새해 말씀을 뽑아 보세요. 나만의 색을 고르고 말씀카드나 휴대폰 배경화면으로 간직할 수 있어요.">
+  <meta property="og:title" content="2027 새해 말씀 뽑기 · 홍콩엘림교회">
+  <meta property="og:description" content="올 한 해, 하나님이 내게 주신 말씀은 무엇일까요?">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./elim.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./cards.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body data-page="home">
+<svg width="0" height="0" class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <defs>
+  <symbol id="heart" viewBox="0 0 32 30"><path d="M15.1 28C10.5 24.8 2 19.8 1.8 11.9 1.3 2.2 10.6.1 15.6 8.1 18.1 1.2 27.6.7 29.4 8.6 31.3 16.8 21.3 25.5 16.7 28.1Q15.8 28.8 15.1 28Z" fill="currentColor"/></symbol>
+  <symbol id="star" viewBox="0 0 32 37"><path d="M14.6 2Q16.1-1.4 17 2C18.9 11 21.1 14.6 30.3 17.2Q33.8 18.6 30.1 20C21.8 21.5 19.1 25.6 16.8 35.1Q15.9 38.6 14.3 35.2C12.8 26 10.5 22.5 1.6 19.7Q-1.3 18.1 1.8 17C10.3 15.1 12.2 11.7 14.6 2Z" fill="currentColor"/></symbol>
+  <symbol id="twin" viewBox="0 0 58 51"><use href="#star" x="0" y="12" width="34" height="39"/><use href="#star" x="34" y="0" width="20" height="23"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="m5.4 12.5 4.3 4.4L19 7.1" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+  <symbol id="rays" viewBox="0 0 33 45"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="5"><path d="M24 4l5 9M5 17l15 7M7 40l13-4"/></g></symbol>
+  <symbol id="homeIcon" viewBox="0 0 24 24"><path d="M2 11 10.3 3.4q1.6-1.4 3.3 0L22 11M5 9v9.8q0 2.2 2 2.2h3v-7h4v7h3q2 0 2-2V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="retry" viewBox="0 0 24 24"><path d="M3.5 5v5.9h5.8M4 10a8.2 8.2 0 1 1 .9 6.5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M3.5 15v3.5q0 2.5 3 2.5h11q3 0 3-2.5V15" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="6.8"/><path d="m15.7 15.7 5.3 5.2M10.4 7.5v5.8M7.5 10.4h5.8"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M7 10H5q-1.5 0-1.5 2v7q0 2 2 2h13q2 0 2-2v-7q0-2-2-2h-2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ </defs>
+</svg>
+<div id="site">
+  <header class="topbar">
+    <button class="identity" data-home aria-label="홍콩엘림교회 처음으로"><img src="./elim.svg" alt="" width="62" height="52"><span>홍콩엘림교회</span></button>
+    <nav aria-label="말씀카드 메뉴">
+      <button class="return" data-home hidden><svg aria-hidden="true"><use href="#homeIcon"/></svg>처음으로</button>
+      <button id="openLibrary" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#heart"/></svg>내 말씀함</button>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="home" aria-labelledby="headline">
+      <div class="intro">
+        <img class="sun" src="./art-sun.webp" alt="">
+        <div class="flight" aria-hidden="true">
+          <svg viewBox="0 0 158 72"><path d="M4 65C48 64 82 31 69 14 55-5 34 35 67 47 93 56 135 37 154 18" fill="none" stroke="#9c7859" stroke-linecap="round" stroke-width="2.6" stroke-dasharray="6 8"/></svg>
+          <img src="./art-plane.webp" alt="">
+        </div>
+        <h1 id="headline" tabindex="-1">
+          <span class="year"><svg aria-hidden="true"><use href="#rays"/></svg><img src="./year.svg" alt="2027"><svg aria-hidden="true"><use href="#rays"/></svg></span>
+          <span class="name"><img src="./heading.svg" alt="새해 말씀 뽑기"><svg class="leftStars" aria-hidden="true"><use href="#twin"/></svg><svg class="rightStars" aria-hidden="true"><use href="#twin"/></svg></span>
+        </h1>
+        <p>올 한 해, 하나님이 내게 주신 말씀은 무엇일까요?</p>
+      </div>
+      <div class="scene">
+        <div class="fan" role="group" aria-label="카드를 고르면 무작위로 말씀이 열려요">
+          <button class="cover outer l2" data-draw aria-label="보랏빛 카드로 말씀 뽑기">
+            <span class="face"><img src="./art-prayer.webp" alt=""><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          </button>
+          <button class="cover l1" data-draw aria-label="분홍빛 카드로 말씀 뽑기">
+            <span class="face"><img src="./art-balloons.webp" alt=""><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          </button>
+          <button class="cover middle" data-draw aria-label="노란빛 카드로 말씀 뽑기">
+            <span class="face"><img src="./art-together.webp" alt="" fetchpriority="high"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#heart"/></svg></span>
+          </button>
+          <button class="cover r1" data-draw aria-label="하늘빛 카드로 말씀 뽑기">
+            <span class="face"><img src="./art-umbrella.webp" alt=""><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          </button>
+          <button class="cover outer r2" data-draw aria-label="연둣빛 카드로 말씀 뽑기">
+            <span class="face"><img src="./art-song.webp" alt=""><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>
+          </button>
+        </div>
+        <svg class="flutter one" aria-hidden="true"><use href="#heart"/></svg>
+        <svg class="flutter two" aria-hidden="true"><use href="#star"/></svg>
+        <svg class="flutter three" aria-hidden="true"><use href="#heart"/></svg>
+        <svg class="flutter four" aria-hidden="true"><use href="#star"/></svg>
+      </div>
+      <div class="start">
+        <button type="button" class="primary draw" id="draw" data-draw>
+          <svg aria-hidden="true" class="drawIcon" viewBox="0 0 36 36"><g stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 29c-.7-4.6-1.9-12.2-2.9-18.9-.2-2 .6-3 2.5-3.4L12 5.3"/><rect x="11.7" y="5.2" width="19.5" height="26" rx="3.1" transform="rotate(11 21 18)"/></g><use href="#heart" x="16.2" y="13.1" width="10.5" height="10" transform="rotate(11 21 18)"/></svg>
+          <img src="./draw.svg" alt="말씀 뽑기">
+        </button>
+      </div>
+    </section>
+    <section id="result" aria-labelledby="resultTitle" hidden>
+      <div class="display">
+        <button type="button" class="picture" id="zoom" aria-label="말씀카드 크게 보기" aria-haspopup="dialog">
+          <img id="card" alt="">
+          <canvas id="draft" aria-hidden="true" hidden></canvas>
+          <span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        </button>
+        <svg class="shine s1" aria-hidden="true"><use href="#twin"/></svg>
+        <svg class="shine s2" aria-hidden="true"><use href="#heart"/></svg>
+        <div id="confetti" aria-hidden="true"></div>
+      </div>
+      <div class="controls">
+        <div class="resultHeading">
+          <h1 id="resultTitle" tabindex="-1"><img src="./mine.svg" alt="내게 주신 말씀"><svg aria-hidden="true"><use href="#heart"/></svg></h1>
+          <p id="reference"></p>
+        </div>
+        <div class="option">
+          <div class="caption"><span id="swatchTitle">배경 색상</span><output id="colorName" for="custom">흰색</output></div>
+          <div class="palette" role="group" aria-labelledby="swatchTitle" id="palette">
+            <label class="choice custom" title="직접 색상 선택"><input type="color" id="custom" value="#ffd1b9" aria-label="배경 색상 직접 선택"><span><svg aria-hidden="true"><use href="#tick"/></svg></span></label>
+          </div>
+        </div>
+        <div class="sizes" role="group" aria-label="저장할 이미지 비율">
+          <button data-size="card" aria-pressed="false"><svg viewBox="0 0 22 24"><rect x="4" y="3" width="14" height="18" rx="2.4"/></svg>기본 카드</button>
+          <button data-size="phone" aria-pressed="true"><svg viewBox="0 0 22 24"><rect x="5" y="1.6" width="12" height="20.8" rx="2.5"/><path d="M10 19.5h2"/></svg>휴대폰 배경화면</button>
+        </div>
+        <div id="phoneSettings">
+          <div class="ratioInfo">
+            <label for="ratio">화면 비율</label>
+            <output id="ratioText" for="ratio">9:20</output>
+            <span id="resolution"></span>
+          </div>
+          <div class="ratioAdjust">
+            <button id="shorter" aria-label="세로 길이 줄이기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+            <input type="range" id="ratio" min="16" max="22" step="0.1" value="20">
+            <button id="longer" aria-label="세로 길이 늘리기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></button>
+          </div>
+        </div>
+        <div class="exports">
+          <a class="primary" id="save" download><svg aria-hidden="true"><use href="#download"/></svg>이미지 저장</a>
+          <button id="share" aria-label="이미지 공유하기" title="이미지 공유하기" hidden><svg aria-hidden="true"><use href="#share"/></svg></button>
+        </div>
+        <div class="more">
+          <button id="again" data-draw><svg aria-hidden="true"><use href="#retry"/></svg>다시 뽑기</button>
+        </div>
+      </div>
+    </section>
+    <noscript>말씀을 뽑으려면 브라우저 설정에서 자바스크립트를 켜 주세요.</noscript>
+  </main>
+  <div class="meadow" aria-hidden="true"></div>
+</div>
+<dialog id="library" aria-labelledby="libraryTitle">
+  <div class="bookHead"><h2 id="libraryTitle"><img src="./collection.svg" alt="내 말씀함"></h2><button data-close aria-label="말씀함 닫기"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+  <p id="bookNote"></p>
+  <div id="shelf"></div>
+  <div id="empty" hidden><img src="./art-lamb.webp" alt=""><p>아직 뽑은 말씀이 없어요.</p><button class="primary" data-draw>말씀 뽑기</button></div>
+</dialog>
+<dialog id="viewer" aria-label="말씀카드 크게 보기">
+  <button data-close aria-label="크게 보기 닫기"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <img id="largeCard" alt="">
+  <p>이미지를 길게 누르면 사진으로 저장할 수 있어요.</p>
+</dialog>
+<div class="toast" role="status" aria-live="polite" id="status" hidden></div>
+</body>
+</html>

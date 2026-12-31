@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 166" preserveAspectRatio="none">
+<defs>
+ <g id="sprig" fill="none" stroke="#8db277" stroke-width="4.4" stroke-linecap="round"><path d="M0-1Q-3-13-10-17M2-2Q1-17 6-23M6 0Q11-10 16-12"/></g>
+ <g id="blade" fill="none" stroke="#8caf71" stroke-width="3.3" stroke-linecap="round"><path d="M0-2Q-1-9-5-12M4-3Q6-8 10-9"/></g>
+ <g id="daisy">
+  <path d="M-1 0Q1-28-2-44" stroke-linecap="round" stroke="#739b62" stroke-width="4" fill="none"/>
+  <path d="M0-6Q-16-7-20-22Q-5-22 0-6M1-13Q4-31 18-31Q18-19 1-13Z" fill="#84ae69"/>
+  <path d="M-2-55C-8-76 11-73 10-58 24-67 31-47 13-45 26-32 6-24 3-40-3-23-19-34-10-45-28-45-23-66-7-56Q-8-61-2-55Z" fill="currentColor" transform="translate(-2 8) rotate(-11 0 -50)"/>
+  <circle fill="#ffbc38" cx="-1" cy="-42" r="7"/>
+ </g>
+ <g id="flower">
+  <path d="M2-2Q5-18 1-31" stroke="#80aa6b" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  <path d="M3-9Q-1-19-13-18Q-11-8 3-9M3-5Q9-18 20-13Q16-5 3-5" fill="#8cb871"/>
+  <path d="M-4-37C-12-55 5-56 5-41 17-54 27-35 11-32 27-22 8-11 4-25-5-10-20-25-9-31-24-32-16-49-4-37Z" fill="currentColor"/>
+  <circle cx="1" cy="-33" r="5" fill="#fff5cc"/>
+ </g>
+</defs>
+<path fill="#e6f1cf" d="M0 49Q124 22 318 91T699 132Q951 152 1092 100C1259 34 1385 22 1500 54V168H0Z"/>
+<path fill="#d4e9bb" d="M0 79C90 107 191 59 388 116C511 147 600 151 734 142Q866 121 945 127C1066 139 1146 142 1271 93Q1391 53 1500 74V168H0Z"/>
+<path fill="#c5e1ae" d="M0 115C142 60 252 84 384 137Q421 152 495 168H0ZM1500 105C1385 71 1345 133 1176 146Q1119 150 1064 168H1500Z"/>
+<use href="#blade" transform="translate(34 76) rotate(13)"/>
+<use href="#daisy" color="#fffdf5" transform="translate(113 111) rotate(-8) scale(1.19)"/>
+<use href="#flower" color="#ffb83d" transform="translate(152 107) rotate(17) scale(.83)"/>
+<use href="#sprig" transform="translate(80 112) rotate(-15) scale(.68)"/>
+<use href="#blade" transform="translate(245 133) rotate(10) scale(1.1)"/>
+<use href="#sprig" transform="translate(324 110) rotate(-7) scale(.7)"/>
+<use href="#daisy" color="#fffdf6" transform="translate(422 148) rotate(8) scale(.59)"/>
+<use href="#blade" transform="translate(539 152) rotate(-14) scale(.77)"/>
+<use href="#blade" transform="translate(958 150) rotate(1)"/>
+<use href="#flower" color="#ffbf51" transform="translate(1095 136) rotate(-19) scale(.75)"/>
+<use href="#blade" transform="translate(1122 134) rotate(-8)"/>
+<use href="#sprig" transform="translate(1218 99) rotate(6) scale(.64)"/>
+<use href="#flower" color="#ff9784" transform="translate(1328 106) rotate(-18) scale(.95)"/>
+<use href="#daisy" color="#fffef8" transform="translate(1361 98) rotate(12) scale(1.24)"/>
+<use href="#sprig" transform="translate(1400 112) rotate(19) scale(.83)"/>
+<use href="#blade" transform="translate(1467 76) scale(1.2)"/>
+<g fill="#fffbea">
+  <ellipse cx="52" cy="141" rx="4" ry="3.6"/><circle cx="62" cy="133" r="2.6"/><circle cx="275" cy="106" r="4"/><circle cx="371" cy="143" r="3.7"/>
+  <ellipse cx="1160" cy="131" rx="4.7" ry="3.6"/><circle cx="1169" cy="139" r="2.5"/><circle cx="1273" cy="114" r="4.2"/><circle cx="1434" cy="134" r="3.5"/>
+</g>
+</svg>

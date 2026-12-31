@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 94" preserveAspectRatio="none">
+<defs>
+ <g id="sprig" fill="none" stroke="#8db277" stroke-width="4.4" stroke-linecap="round"><path d="M0-1Q-3-13-10-17M2-2Q1-17 6-23M6 0Q11-10 16-12"/></g>
+ <g id="blade" fill="none" stroke="#8caf71" stroke-width="3.3" stroke-linecap="round"><path d="M0-2Q-1-9-5-12M4-3Q6-8 10-9"/></g>
+ <g id="daisy">
+  <path d="M-1 0Q1-28-2-44" stroke-linecap="round" stroke="#739b62" stroke-width="4" fill="none"/>
+  <path d="M0-6Q-16-7-20-22Q-5-22 0-6M1-13Q4-31 18-31Q18-19 1-13Z" fill="#84ae69"/>
+  <path d="M-2-55C-8-76 11-73 10-58 24-67 31-47 13-45 26-32 6-24 3-40-3-23-19-34-10-45-28-45-23-66-7-56Q-8-61-2-55Z" fill="currentColor" transform="translate(-2 8) rotate(-11 0 -50)"/>
+  <circle fill="#ffbc38" cx="-1" cy="-42" r="7"/>
+ </g>
+ <g id="flower">
+  <path d="M2-2Q5-18 1-31" stroke="#80aa6b" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+  <path d="M3-9Q-1-19-13-18Q-11-8 3-9M3-5Q9-18 20-13Q16-5 3-5" fill="#8cb871"/>
+  <path d="M-4-37C-12-55 5-56 5-41 17-54 27-35 11-32 27-22 8-11 4-25-5-10-20-25-9-31-24-32-16-49-4-37Z" fill="currentColor"/>
+  <circle cx="1" cy="-33" r="5" fill="#fff5cc"/>
+ </g>
+</defs>
+<path fill="#e4f0cc" d="M0 29 Q33 9 119 47 T262 72 Q309 66 361 41 T480 29 V95H0Z"/>
+<path fill="#d4e9bb" d="M0 43 Q51 37 115 56 T237 73 Q295 66 346 63 T480 34V96H0Z"/>
+<path fill="#c5e1ae" d="M0 61Q51 39 123 77L173 96H0ZM480 58Q432 42 374 76L306 96H480Z"/>
+<use href="#daisy" color="#fffdf6" transform="translate(45 65) rotate(-12) scale(.83)"/>
+<use href="#flower" color="#ffb83d" transform="translate(69 65) rotate(11) scale(.57)"/>
+<use href="#blade" transform="translate(23 73) scale(.8)"/>
+<use href="#sprig" transform="translate(122 62) rotate(9) scale(.51)"/>
+<use href="#blade" transform="translate(193 82) rotate(6) scale(.7)"/>
+<use href="#blade" transform="translate(321 75) scale(.8)"/>
+<use href="#daisy" color="white" transform="translate(427 57) rotate(15) scale(.82)"/>
+<use href="#flower" color="#ff9784" transform="translate(403 65) rotate(-8) scale(.65)"/>
+<use href="#sprig" transform="translate(459 65) rotate(9) scale(.56)"/>
+<g fill="white"><circle cx="89" cy="74" r="2.9"/><circle cx="102" cy="66" r="2"/><circle cx="363" cy="76" r="2.6"/><circle cx="439" cy="81" r="2.3"/></g></svg>
